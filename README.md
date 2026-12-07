@@ -2,6 +2,10 @@
 
 # Laravel Go Fake Cartoons
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-fake-cartoons?style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-fake-cartoons/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-fake-cartoons/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-fake-cartoons/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-go-fake-cartoons?style=flat-square)](LICENSE.md)
+
 Cartoon company names for [Laravel for Go](https://go.laravel.com) model factories: Planet Express, Krusty Krab, ACME Corporation, Monsters, Inc. and friends.
 
 Go port of [jeffersongoncalves/laravel-fake-cartoons](https://github.com/jeffersongoncalves/laravel-fake-cartoons). Go can't add methods to `factory.Faker`, so it's a function that takes the faker: it uses the faker's seeded randomness, so tests stay reproducible.
