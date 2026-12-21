@@ -2,7 +2,7 @@ module github.com/jeffersongoncalves/laravel-go-fake-cartoons
 
 go 1.27.4
 
-require go.laravel.com v0.2.0
+require go.laravel.com v0.3.0
 
 require (
 	github.com/cespare/xxhash/v2 v2.3.0 // indirect
